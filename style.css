@@ -1,0 +1,87 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background-color: #f4f4f4;
+color: #333;
+}
+header {
+background-color: #286b50;
+color: white;
+text-align: center;
+padding: 25px;
+}
+nav {
+background-color: #222;
+padding: 15px;
+text-align: center;
+}
+nav a {
+color: white;
+text-decoration: none;
+margin: 10px;
+display: inline-block;
+}
+nav a:hover {
+color: #a8e6c1;
+}
+section {
+background-color: white;
+margin: 20px;
+padding: 20px;
+border-radius: 8px;
+}
+h2 {
+color: #286b50;
+}
+button {
+background-color: #286b50;
+color: white;
+border: none;
+padding: 10px 15px;
+margin: 5px;
+border-radius: 5px;
+cursor: pointer;
+}
+button:hover {
+background-color: #194b37;
+}
+input, select {
+padding: 10px;
+margin: 8px;
+border: 1px solid #ccc;
+border-radius: 5px;
+}
+.food-container {
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+}
+.food-card {
+background-color: #e9f5ee;
+padding: 15px;
+width: 180px;
+border-radius: 8px;
+text-align: center;
+}
+.food-card:hover {
+background-color: #cce8d7;
+}
+#cart {
+padding: 10px;
+}
+.cart-item {
+background-color: #f4f4f4;
+padding: 10px;
+margin: 8px 0;
+border-radius: 5px;
+}
+#bill {
+font-weight: bold;
+line-height: 1.8;
+}
+footer {
+background-color: #222;
+color: white;
+text-align: center;
+padding: 15px;
+}
