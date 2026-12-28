@@ -3,6 +3,9 @@
 <head>
 <title>Campus Canteen Ordering System</title>
 <link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/typewriter-effect@latest/dist/core.js" defer></script>
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js" defer></script>
 <script src="script.js" defer></script>
 </head>
 <body>
@@ -20,7 +23,9 @@
 <a href="#menu">Food Menu</a>
 </nav>
 <section id="home">
+<div id="particles-js"></div>
 <h2>Home</h2>
+<h3 id="typewriter"></h3>
 <p>Welcome to RGUKT Campus Canteen.</p>
 <p>Choose your favourite food and place your order easily.</p>
 </section>
@@ -90,27 +95,27 @@
 <h2>Food Menu</h2>
 <input type="text" id="foodSearch" placeholder="Search food items">
 <div class="food-container">
-<div class="food-card">
+<div class="food-card" data-tilt>
 <h3>Veg Fried Rice</h3>
 <p>Price: ₹80</p>
 <button class="addBtn" data-name="Veg Fried Rice" data-price="80">Add to Cart</button>
 </div>
-<div class="food-card">
+<div class="food-card" data-tilt>
 <h3>Chicken Biryani</h3>
 <p>Price: ₹150</p>
 <button class="addBtn" data-name="Chicken Biryani" data-price="150">Add to Cart</button>
 </div>
-<div class="food-card">
+<div class="food-card" data-tilt>
 <h3>Masala Dosa</h3>
 <p>Price: ₹60</p>
 <button class="addBtn" data-name="Masala Dosa" data-price="60">Add to Cart</button>
 </div>
-<div class="food-card">
+<div class="food-card" data-tilt>
 <h3>Sandwich</h3>
 <p>Price: ₹50</p>
 <button class="addBtn" data-name="Sandwich" data-price="50">Add to Cart</button>
 </div>
-<div class="food-card">
+<div class="food-card" data-tilt>
 <h3>Fresh Juice</h3>
 <p>Price: ₹40</p>
 <button class="addBtn" data-name="Fresh Juice" data-price="40">Add to Cart</button>

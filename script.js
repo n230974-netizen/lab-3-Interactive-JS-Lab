@@ -342,3 +342,68 @@ alert("Please enter your name");
 }
 }
 });
+const typewriter = new Typewriter('#typewriter', {
+    loop: true,
+    delay: 75
+});
+
+typewriter
+    .typeString('Welcome to RGUKT Canteen!')
+    .pauseFor(1500)
+    .deleteAll()
+    .typeString('Order Your Favourite Food!')
+    .pauseFor(1500)
+    .deleteAll()
+    .typeString('Fresh Food, Happy Campus!')
+    .pauseFor(1500)
+    .deleteAll()
+    .start();
+    particlesJS("particles-js", {
+particles: {
+number: {
+value: 40
+},
+color: {
+value: "#286b50"
+},
+shape: {
+type: "circle"
+},
+opacity: {
+value: 0.5
+},
+size: {
+value: 4
+},
+line_linked: {
+enable: true,
+distance: 120,
+color: "#286b50",
+opacity: 0.3,
+width: 1
+},
+move: {
+enable: true,
+speed: 2
+}
+},
+interactivity: {
+events: {
+onhover: {
+enable: true,
+mode: "repulse"
+},
+onclick: {
+enable: true,
+mode: "push"
+}
+}
+},
+retina_detect: true
+});
+VanillaTilt.init(document.querySelectorAll(".food-card"), {
+max: 15,
+speed: 400,
+glare: true,
+"max-glare": 0.3
+});
